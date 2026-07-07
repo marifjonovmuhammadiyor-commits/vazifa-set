@@ -1,0 +1,4 @@
+words = ["olma", "banan", "olma", "uzum", "banan"]
+unique_words = set(words)
+repeated_count = len(words) - len(unique_words)
+print("Takroriy sozlar soni:", repeated_count)
